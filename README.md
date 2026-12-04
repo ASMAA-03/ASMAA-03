@@ -1,46 +1,91 @@
 <div align="center">
 
-# GitHub Stats:
+# (❁´◡`❁) Asmaa 
 
-![](https://github-readme-stats.shion.dev/api?username=ASMAA-03&theme=radical&hide_border=true&include_all_commits=false&count_private=false)
-<br/>
+### Software Engineering Graduate | Full-Stack Developer 💻
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Software+Engineering+Graduate+%F0%9F%8E%93;Java+%26+Spring+Boot+Developer+%E2%98%95;React+%26+JavaScript+Developer+%E2%9A%9B%EF%B8%8F;Always+Learning%2C+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
+
 <br/>
 
-![](https://streak-stats.demolab.com/?user=ASMAA-03&theme=radical&hide_border=true)<br/>
+<a href="https://github.com/ASMAA-03">
+<img src="https://img.shields.io/badge/GITHUB-1A1B27?style=for-the-badge&logo=github&logoColor=9B8CFF"/>
+</a>
+
+</div>
+
+---
+
+## 🌱 About Me
+
+Software Engineering graduate from **Al-Balqa Applied University**, passionate about building practical software solutions and continuously improving my development skills.
+
+- 💻 Interested in **Backend Development** and **Full-Stack Development**.
+- ☕ Working with **Java & Spring Boot** to build backend applications and REST APIs.
+- ⚛️ Building interactive user interfaces using **React.js** and **JavaScript**.
+- 🗄️ Learning database design and working with **SQL & PostgreSQL**.
+- 🧠 Practicing Data Structures & Algorithms to strengthen problem-solving skills.
+- 🚀 Always exploring new technologies and improving through hands-on projects.
+
+---
+
+## 🛰️ Tech Stack
 
 <div align="center">
 
-# Tech Stack:
+### 💻 Programming Languages
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS"width="40"height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="jira" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/></br>
-  <div align="center">
-    
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![SDLC](https://img.shields.io/badge/SDLC-555555?style=for-the-badge&logo=databricks&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-00599C?style=for-the-badge&logo=icloud&logoColor=white)
-![UML](https://img.shields.io/badge/UML-FF6F00?style=for-the-badge&logo=uml&logoColor=white)
-![Data Structures](https://img.shields.io/badge/Data%20Structures-3776AB?style=for-the-badge&logo=thealgorithms&logoColor=white)
-![Algorithms](https://img.shields.io/badge/Algorithms-00BC8E?style=for-the-badge&logo=thealgorithms&logoColor=white)
-![Requirements Eng.](https://img.shields.io/badge/Requirements%20Eng.-1572B6?style=for-the-badge&logo=googleanalytics&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,js,html,css" />
+
+### ⚛️ Frameworks & Libraries
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,flutter" />
+
+### 🗄️ Database
+
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+### 🛠️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+
+### 🧠 Concepts & Methodologies
+
+![OOP](https://img.shields.io/badge/OOP-555555?style=for-the-badge)
+![SDLC](https://img.shields.io/badge/SDLC-555555?style=for-the-badge)
+
 </div>
 
-</p>
-</div>
-<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='5px"'>
+---
+
+## 🌌 Featured Projects
+
+### 📚 Library Management System
+
+*A Java-based console application for managing books, members, and library operations.*
+
+**Tech:** `Java` · `OOP` · `Collections` · `HashMap` · `Enums`· `Junit`
+
+- Implementing book and member management.
+- Organizing application logic using Model and Service packages.
+- Practicing object-oriented programming and data handling.
+
+---
+
+### 📝 Todo List Application
+
+*A full-stack task management application that allows users to manage and organize daily tasks.*
+
+**Tech:** `React` · `Vite` · `Tailwind CSS` · `Java` · `Spring Boot` · `REST APIs`
+
+- Building interactive task management interfaces.
+- Connecting frontend components with backend APIs.
+- Implementing CRUD operations.
+
+---
+<img align='center' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='5px"'>
 
 
 
