@@ -14,7 +14,8 @@
 
 </div>
 
----
+
+
 
 ## 🌱 About Me
 
@@ -27,7 +28,7 @@ Software Engineering graduate from **Al-Balqa Applied University**, passionate a
 - 🧠 Practicing Data Structures & Algorithms to strengthen problem-solving skills.
 - 🚀 Always exploring new technologies and improving through hands-on projects.
 
----
+
 
 ## 🛰️ Tech Stack
 
