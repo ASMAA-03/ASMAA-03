@@ -1,6 +1,6 @@
 <div align="center">
 
-# (❁´◡`❁) Asmaa 
+# ᓚᘏᗢ Asmaa 
 
 ### Software Engineering Graduate | Full-Stack Developer 💻
 
