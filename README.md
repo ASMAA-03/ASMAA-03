@@ -32,7 +32,7 @@ Software Engineering graduate from **Al-Balqa Applied University**, passionate a
 
 ## 🛰️ Tech Stack
 
-<div align="center">
+<div align="left">
 
 ### 💻 Programming Languages
 
@@ -59,30 +59,6 @@ Software Engineering graduate from **Al-Balqa Applied University**, passionate a
 
 </div>
 
-
-## 🌌 Featured Projects
-
-### 📚 Library Management System
-
-*A Java-based console application for managing books, members, and library operations.*
-
-**Tech:** `Java` · `OOP` · `Collections` · `HashMap` · `Enums`· `Junit`
-
-- Implementing book and member management.
-- Organizing application logic using Model and Service packages.
-- Practicing object-oriented programming and data handling.
-
----
-
-### 📝 Todo List Application
-
-*A full-stack task management application that allows users to manage and organize daily tasks.*
-
-**Tech:** `React` · `Vite` · `Tailwind CSS` · `Java` · `Spring Boot` · `REST APIs`
-
-- Building interactive task management interfaces.
-- Connecting frontend components with backend APIs.
-- Implementing CRUD operations.
 
 
 <img align='center' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='5px"'>
