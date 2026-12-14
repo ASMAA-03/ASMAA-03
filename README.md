@@ -34,23 +34,34 @@
 
 ### ⚛️ Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,flutter" />
+<img src="https://skillicons.dev/icons?i=spring,react,nextjs,tailwind,bootstrap" />
 
 ### 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+
+🧪 Testing
+
+<img src="https://skillicons.dev/icons?i=postman" />
+<img src="https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white" />
 
 ### 🛠️ Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,maven" />
 
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 
 ### 🧠 Concepts & Methodologies
 
 ![OOP](https://img.shields.io/badge/OOP-555555?style=for-the-badge)
+![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-555555?style=for-the-badge)
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-555555?style=for-the-badge)
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-555555?style=for-the-badge)
 ![SDLC](https://img.shields.io/badge/SDLC-555555?style=for-the-badge)
-
+![Java Collections](https://img.shields.io/badge/Java_Collections-555555?style=for-the-badge)
+![Exception Handling](https://img.shields.io/badge/Exception_Handling-555555?style=for-the-badge)
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-555555?style=for-the-badge)
+![Database Design](https://img.shields.io/badge/Database_Design-555555?style=for-the-badge)
+![Git Version Control](https://img.shields.io/badge/Git_Version_Control-555555?style=for-the-badge)
 </div>
 
 
