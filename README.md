@@ -16,19 +16,13 @@
 
 
 
-
 ## 🌱 About Me
 
-Software Engineering graduate from **Al-Balqa Applied University**, passionate about building practical software solutions and continuously improving my development skills.
-
-- 💻 Interested in **Backend Development** and **Full-Stack Development**.
-- ☕ Working with **Java & Spring Boot** to build backend applications and REST APIs.
-- ⚛️ Building interactive user interfaces using **React.js** and **JavaScript**.
-- 🗄️ Learning database design and working with **SQL & PostgreSQL**.
-- 🧠 Practicing Data Structures & Algorithms to strengthen problem-solving skills.
-- 🚀 Always exploring new technologies and improving through hands-on projects.
-
-
+- 👾 Software Engineering graduate who enjoys turning ideas into functional applications .
+- 💡 Interested in Backend Engineering, Full-Stack Development, and building scalable applications using Java and Spring Boot.
+- 🛠️ Solid understanding of SDLC, Data Structures & Algorithms, OOP, and Software Engineering fundamentals.
+- ⚡ Collaborated with Data Stream Team as part of the Logistics Team, contributing to team coordination and logistical activities.
+- ✨ Always curious about what's happening behind the scenes.
 
 ## 🛰️ Tech Stack
 
