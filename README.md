@@ -50,21 +50,21 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,maven" />
 
 
-### 🧠 Concepts & Methodologies
+### 🧠 Concepts & Software Engineering Fundamentals
 
 ![OOP](https://img.shields.io/badge/OOP-555555?style=for-the-badge)
-![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-555555?style=for-the-badge)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-555555?style=for-the-badge)
 ![Problem Solving](https://img.shields.io/badge/Problem_Solving-555555?style=for-the-badge)
-![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-555555?style=for-the-badge)
+![Requirements Engineering](https://img.shields.io/badge/Requirements_Engineering-555555?style=for-the-badge)
+![Software Design](https://img.shields.io/badge/Software_Design-555555?style=for-the-badge)
 ![SDLC](https://img.shields.io/badge/SDLC-555555?style=for-the-badge)
-![Java Collections](https://img.shields.io/badge/Java_Collections-555555?style=for-the-badge)
-![Exception Handling](https://img.shields.io/badge/Exception_Handling-555555?style=for-the-badge)
-![Unit Testing](https://img.shields.io/badge/Unit_Testing-555555?style=for-the-badge)
 ![Database Design](https://img.shields.io/badge/Database_Design-555555?style=for-the-badge)
-![Git Version Control](https://img.shields.io/badge/Git_Version_Control-555555?style=for-the-badge)
-</div>
-
-
+![UML](https://img.shields.io/badge/UML-555555?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile_Methodologies-555555?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/RESTful_APIs-555555?style=for-the-badge)
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-555555?style=for-the-badge)
+![Exception Handling](https://img.shields.io/badge/Exception_Handling-555555?style=for-the-badge)
+![Version Control](https://img.shields.io/badge/Version_Control-555555?style=for-the-badge)
 
 <img align='center' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='5px"'>
 
